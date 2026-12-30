@@ -8,8 +8,8 @@ Crimson Pass is preparing 4-bit and 2-bit weight releases based on [Sand AI’s 
 
 | Checkpoint | Release status |
 | --- | --- |
-| MAGI-2 482B · 4-bit weights | Pending |
-| MAGI-2 482B · 2-bit weights | Pending |
+| MAGI-2 482B · 4-bit weights | Scheduled for December 30, 2026 (UTC+8) |
+| MAGI-2 482B · 2-bit weights | Scheduled for December 30, 2026 (UTC+8) |
 
 Downloads and release notes will appear in [GitHub Releases](https://github.com/Crimson-Pass/MAGI-2-Quantized/releases) as each checkpoint becomes available. The release notes will document the quantization format, supported runtimes, and memory requirements.
 
@@ -25,8 +25,8 @@ Crimson Pass 正在准备发布基于 [Sand AI MAGI-2 482B](https://huggingface.
 
 | 权重 | 发布状态 |
 | --- | --- |
-| MAGI-2 482B · 4-bit 量化权重 | 待发布 |
-| MAGI-2 482B · 2-bit 量化权重 | 待发布 |
+| MAGI-2 482B · 4-bit 量化权重 | 计划于 2026 年 12 月 30 日（北京时间）发布 |
+| MAGI-2 482B · 2-bit 量化权重 | 计划于 2026 年 12 月 30 日（北京时间）发布 |
 
 两个版本发布后，下载入口、量化格式、兼容的推理环境和显存要求将更新到 [GitHub Releases](https://github.com/Crimson-Pass/MAGI-2-Quantized/releases)。
 
